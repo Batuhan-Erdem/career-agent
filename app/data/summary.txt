@@ -1,0 +1,5 @@
+Batuhan Erdem is a 3rd-year Computer Engineering student focused on building scalable software systems and AI-driven applications. He has hands-on experience developing full-stack applications and experimenting with agentic AI workflows.
+
+His technical stack includes Python, Flutter, Spring Boot, Angular, REST APIs, and Azure cloud services. He is particularly interested in AI systems, automation, and building intelligent multi-agent architectures.
+
+Currently, he is seeking opportunities to work on impactful software and AI projects where he can grow as a systems-oriented engineer.

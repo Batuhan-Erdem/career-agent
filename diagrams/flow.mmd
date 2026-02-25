@@ -1,0 +1,21 @@
+flowchart TD
+
+    A[Employer Message Arrives] --> B[Send Mobile Notification]
+
+    B --> C[Unknown / Risk Detector]
+
+    C -->|Unknown or Risky| D[Notify Human Intervention]
+    D --> E[Log Event]
+    E --> F[Draft Clarification Response]
+    F --> G[Return Draft - No Auto Send]
+
+    C -->|Safe| H[Primary Career Agent Draft Response]
+
+    H --> I[Evaluator Agent (LLM-as-Judge)]
+
+    I -->|Score < Threshold| J[Auto Revision Loop]
+    J --> I
+
+    I -->|Approved| K[Send Final Response]
+    K --> L[Send Mobile Notification]
+    L --> M[Log Final Response]

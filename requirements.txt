@@ -1,0 +1,8 @@
+openai
+openai-agents
+python-dotenv
+requests
+gradio
+pypdf
+fastapi
+uvicorn
